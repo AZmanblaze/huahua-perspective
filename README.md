@@ -25,12 +25,35 @@
 
 ## 安装
 
-把本目录复制到你的 skills 目录：
+### ⚡ 一句话安装（推荐，类 harness 工具通用）
+
+适用于 **WorkBuddy、Claude Code、Codex、Cursor、OpenClaw** 等 50+ 支持 Agent Skills 标准的工具：
 
 ```bash
-# Claude Code / 任意 skills-compatible runtime
-cp -r huahua-perspective ~/.claude/skills/
+npx skills add AZmanblaze/huahua-perspective -g -y
 ```
+
+- `-g`：装到用户级目录（所有项目可用）；`-y`：跳过确认提示
+- 装完即可用：`用花花的视角，同事抢我功劳，我要不要撕破脸？`
+
+### WorkBuddy
+
+WorkBuddy 采用 Agent Skills 标准，上面一句话命令直接可用。也可以手动放：
+
+```bash
+# 复制到 WorkBuddy 用户级技能目录
+cp -r skills/huahua-perspective ~/.workbuddy/skills/
+```
+
+### Claude Code
+
+```bash
+cp -r skills/huahua-perspective ~/.claude/skills/
+```
+
+### 手动安装（任意工具）
+
+把 `skills/huahua-perspective/` 整个文件夹复制到你的技能目录即可（工具对应的 `~/.claude/skills/`、`~/.workbuddy/skills/`、`.codex/skills/` 等）。
 
 ## 使用
 
@@ -54,14 +77,14 @@ cp -r huahua-perspective ~/.claude/skills/
 
 ```
 huahua-perspective/
-├── SKILL.md                 # 核心 skill 定义（角色扮演/心智模型/启发式/回答工作流/诚实边界）
+├── skills/
+│   └── huahua-perspective/        # 技能本体（标准 Agent Skills 布局）
+│       ├── SKILL.md               # 核心定义（角色扮演/心智模型/启发式/回答工作流/诚实边界）
+│       ├── test-prompts.json      # 3 个典型测试 prompt
+│       ├── references/research/   # 6 维调研档案（行为/互动/表达DNA/他者/决策/时间线），100+ 独立来源
+│       └── results/card.png       # darwin 优化成果卡片（84→89）
 ├── README.md
-├── LICENSE                  # MIT
-├── test-prompts.json        # 3 个典型测试 prompt
-├── references/
-│   └── research/            # 6 维调研档案（行为/互动/表达DNA/他者/决策/时间线），100+ 独立来源
-└── results/
-    └── card.png             # darwin 优化成果卡片（84→89）
+└── LICENSE                       # MIT
 ```
 
 ## 调研与验证
