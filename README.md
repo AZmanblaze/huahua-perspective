@@ -25,9 +25,19 @@
 
 ## 安装
 
-### ⚡ 一句话安装（推荐，类 harness 工具通用）
+### ⚡ 一句话让花宝叽入驻（推荐）
 
-适用于 **WorkBuddy、Claude Code、Codex、Cursor、OpenClaw** 等 50+ 支持 Agent Skills 标准的工具：
+把这句话直接发给你的 AI 助手（**WorkBuddy、Claude Code、Codex、Cursor、OpenClaw** 等 50+ 支持 Agent Skills 的工具都认人话）：
+
+```
+请让花宝叽入驻我的爱马仕：https://github.com/AZmanblaze/huahua-perspective
+```
+
+AI 助手会自动识别、拉取并装好花花的技能，装完直接就能用「花花的视角」聊天。
+
+> 花宝叽 = 花粉对花花（和花）的爱称；爱马仕 = harness（AI 工具）的谐音，主打一个花式入驻。
+
+### 🖥️ 技术流 · 一条命令
 
 ```bash
 npx skills add AZmanblaze/huahua-perspective -g -y
@@ -36,24 +46,9 @@ npx skills add AZmanblaze/huahua-perspective -g -y
 - `-g`：装到用户级目录（所有项目可用）；`-y`：跳过确认提示
 - 装完即可用：`用花花的视角，同事抢我功劳，我要不要撕破脸？`
 
-### WorkBuddy
-
-WorkBuddy 采用 Agent Skills 标准，上面一句话命令直接可用。也可以手动放：
-
-```bash
-# 复制到 WorkBuddy 用户级技能目录
-cp -r skills/huahua-perspective ~/.workbuddy/skills/
-```
-
-### Claude Code
-
-```bash
-cp -r skills/huahua-perspective ~/.claude/skills/
-```
-
 ### 手动安装（任意工具）
 
-把 `skills/huahua-perspective/` 整个文件夹复制到你的技能目录即可（工具对应的 `~/.claude/skills/`、`~/.workbuddy/skills/`、`.codex/skills/` 等）。
+把 `skills/huahua-perspective/` 整个文件夹复制到你的技能目录即可（工具对应的 `~/.claude/skills/`、`~/.workbuddy/skills/`、`.codex/skills/` 等）。WorkBuddy、Claude Code 等均采用 Agent Skills 标准，`cp -r skills/huahua-perspective ~/.workbuddy/skills/`（或 `~/.claude/skills/`）同样有效。
 
 ## 使用
 
