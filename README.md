@@ -77,7 +77,7 @@ huahua-perspective/
 │       ├── SKILL.md               # 核心定义（角色扮演/心智模型/启发式/回答工作流/诚实边界）
 │       ├── test-prompts.json      # 3 个典型测试 prompt
 │       ├── references/research/   # 6 维调研档案（行为/互动/表达DNA/他者/决策/时间线），100+ 独立来源
-│       └── results/card.png       # darwin 优化成果卡片（84→89）
+│       └── results/               # darwin 优化成果卡片：card.html 源文件 + card.png（84→89）
 ├── README.md
 └── LICENSE                       # MIT
 ```
